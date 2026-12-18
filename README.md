@@ -10,6 +10,11 @@
 > [!NOTE]
 > This repository holds the **project proposal** and its **reference papers**. The hardware, firmware and dashboard are not built yet and will be added here as the project goes on.
 
+<p align="center">
+  <img src="docs/building-animation.gif" width="100%" alt="Animated 3D view of the building: ESP32 nodes in the kitchen, pump room and main gate send readings to the guard-room hub; the roof tank fills and the pump stops, gas is detected in the kitchen, the gate is forced at night, and each alert appears on the guard's OLED screen and in Telegram until the guard presses ACK.">
+  <br><sub>How the system works inside the building: normal reporting → water tank warning → gas alert → gate forced at night → guard acknowledges.</sub>
+</p>
+
 📄 **Full proposal (PDF):** [docs/HCI_Project_Proposal_G07.pdf](docs/HCI_Project_Proposal_G07.pdf)
 
 | | |

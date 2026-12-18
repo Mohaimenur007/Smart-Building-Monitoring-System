@@ -129,3 +129,9 @@ Smart-Building-Monitoring-System/
 ├── references/                        # the 8 reference papers (open access)
 └── README.md
 ```
+
+## License
+
+**All rights reserved.** © 2026 Mohaimenur Rahman Mahin. You are welcome to view this repository, but you need my written permission to copy, download for reuse, modify or share any part of it. To ask, email [mohaimenurrahmanmahin6883@gmail.com](mailto:mohaimenurrahmanmahin6883@gmail.com). See [LICENSE](LICENSE) for the full terms.
+
+The papers in [`references/`](references) are not covered by this notice; each keeps its own Creative Commons licence.
